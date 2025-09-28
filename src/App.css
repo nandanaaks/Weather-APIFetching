@@ -1,0 +1,85 @@
+.container-fluid {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: wheat;
+    background-image: url('https://www.shutterstock.com/shutterstock/videos/1105260607/thumb/1.jpg?ip=x480');
+    background-position: center;
+    background-size: cover;
+}
+
+.weather {
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 20px auto;
+    background-color: rgba(93, 148, 202, 0.459);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.search input {
+    padding: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+.search input:hover,
+.search button:hover {
+  background-color: #f0f0f0;
+}
+
+.search button {
+    margin-left: 3px;
+    padding: 10px ;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.info {
+    margin-top: 20px;
+}
+
+.list-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 2px;
+    list-style: none;
+}
+
+.list-group-item {
+    background-color: rgba(230, 234, 238, 0.377);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    /* font-size: 16px; */
+    text-align: left;
+}
+
+.list-group-item img {
+    display: block;
+    margin: 10px auto;
+    width: 80px;
+    height: 80px;
+
+}
